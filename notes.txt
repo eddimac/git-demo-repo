@@ -1,2 +1,3 @@
 my first line of code
 git is kinda cool
+my changes part 3
